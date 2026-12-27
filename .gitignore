@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+DataSet/
+output/
+new_training/
+new_experiment/
